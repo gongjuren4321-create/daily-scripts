@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>2025年中国各省税收收入热力图</title>
+                <script type="text/javascript" src="https://assets.pyecharts.org/assets/v6/echarts.min.js"></script>
+            <script type="text/javascript" src="https://assets.pyecharts.org/assets/v6/maps/china.js"></script>
+
+    
+</head>
+<body>
+<style>
+  body { margin: 0 !important; padding-top: 40px !important; box-sizing: border-box; }
+  .chart-container {
+    width: 100vw !important;
+    height: calc(100vh - 40px) !important;
+  }
+</style>
+<div style="
+    position: fixed; top: 0; left: 0; right: 0; z-index: 9999;
+    background: rgba(13,17,23,0.92);
+    border-bottom: 1px solid #1e3a5f;
+    padding: 8px 24px;
+    font-family: Microsoft YaHei, SimHei, sans-serif;
+    font-size: 12px;
+    color: #7fb3d3;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+">
+  <span style="color:#c8d6e5;font-weight:bold;">数据来源：</span>
+  <a href="https://www.gotohui.com/finance/topic-5508" target="_blank"
+     style="color:#00bcd4;text-decoration:none;"
+     onmouseover="this.style.textDecoration='underline'"
+     onmouseout="this.style.textDecoration='none'">
+    ① 2025年各省市税收收入排名（聚汇数据）
+  </a>
+  <span style="color:#1e3a5f;">|</span>
+  <a href="https://www.gotohui.com/finance/topic-5548" target="_blank"
+     style="color:#00bcd4;text-decoration:none;"
+     onmouseover="this.style.textDecoration='underline'"
+     onmouseout="this.style.textDecoration='none'">
+    ② 2025年全国税收收入前10省份（聚汇数据）
+  </a>
+  <span style="color:#1e3a5f;">|</span>
+  <a href="https://gks.mof.gov.cn/tongjishuju/202601/t20260130_3982923.htm" target="_blank"
+     style="color:#00bcd4;text-decoration:none;"
+     onmouseover="this.style.textDecoration='underline'"
+     onmouseout="this.style.textDecoration='none'">
+    ③ 财政部2025年财政收支情况
+  </a>
+  <span style="color:#555;margin-left:auto;font-size:11px;">上海、北京数据为估算值</span>
+</div>
+
+    <div id="062a770421464e96889a843d24dae40c" class="chart-container" style="width:1400px; height:900px; "></div>
+    <script>
+        var chart_062a770421464e96889a843d24dae40c = echarts.init(
+            document.getElementById('062a770421464e96889a843d24dae40c'), 'white', {renderer: 'canvas', locale: 'ZH'});
+        var option_062a770421464e96889a843d24dae40c = {
+    "backgroundColor": "#0d1117",
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1500,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "series": [
+        {
+            "type": "map",
+            "name": "\u7a0e\u6536\u6536\u5165\uff08\u4ebf\u5143\uff09",
+            "label": {
+                "show": true,
+                "color": "#c8d6e5",
+                "margin": 8,
+                "fontSize": 9,
+                "fontWeight": "bold",
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            },
+            "map": "china",
+            "data": [
+                {
+                    "name": "\u5e7f\u4e1c\u7701",
+                    "value": 21839.0
+                },
+                {
+                    "name": "\u6c5f\u82cf\u7701",
+                    "value": 15801.6
+                },
+                {
+                    "name": "\u4e0a\u6d77\u5e02",
+                    "value": 15200.0
+                },
+                {
+                    "name": "\u6d59\u6c5f\u7701",
+                    "value": 14280.0
+                },
+                {
+                    "name": "\u5317\u4eac\u5e02",
+                    "value": 12000.0
+                },
+                {
+                    "name": "\u5c71\u4e1c\u7701",
+                    "value": 10416.0
+                },
+                {
+                    "name": "\u56db\u5ddd\u7701",
+                    "value": 7253.9
+                },
+                {
+                    "name": "\u6e56\u5317\u7701",
+                    "value": 5564.7
+                },
+                {
+                    "name": "\u5b89\u5fbd\u7701",
+                    "value": 5404.0
+                },
+                {
+                    "name": "\u6cb3\u5357\u7701",
+                    "value": 5345.0
+                },
+                {
+                    "name": "\u6cb3\u5317\u7701",
+                    "value": 5061.0
+                },
+                {
+                    "name": "\u798f\u5efa\u7701",
+                    "value": 4776.3
+                },
+                {
+                    "name": "\u6e56\u5357\u7701",
+                    "value": 4500.0
+                },
+                {
+                    "name": "\u9655\u897f\u7701",
+                    "value": 3900.0
+                },
+                {
+                    "name": "\u5929\u6d25\u5e02",
+                    "value": 3700.0
+                },
+                {
+                    "name": "\u8fbd\u5b81\u7701",
+                    "value": 3550.0
+                },
+                {
+                    "name": "\u5c71\u897f\u7701",
+                    "value": 3500.0
+                },
+                {
+                    "name": "\u91cd\u5e86\u5e02",
+                    "value": 3350.0
+                },
+                {
+                    "name": "\u6c5f\u897f\u7701",
+                    "value": 3100.0
+                },
+                {
+                    "name": "\u5185\u8499\u53e4\u81ea\u6cbb\u533a",
+                    "value": 2950.0
+                },
+                {
+                    "name": "\u5e7f\u897f\u58ee\u65cf\u81ea\u6cbb\u533a",
+                    "value": 2620.0
+                },
+                {
+                    "name": "\u4e91\u5357\u7701",
+                    "value": 2520.0
+                },
+                {
+                    "name": "\u65b0\u7586\u7ef4\u543e\u5c14\u81ea\u6cbb\u533a",
+                    "value": 2250.0
+                },
+                {
+                    "name": "\u8d35\u5dde\u7701",
+                    "value": 1850.0
+                },
+                {
+                    "name": "\u5409\u6797\u7701",
+                    "value": 1620.0
+                },
+                {
+                    "name": "\u9ed1\u9f99\u6c5f\u7701",
+                    "value": 1420.0
+                },
+                {
+                    "name": "\u7518\u8083\u7701",
+                    "value": 1200.0
+                },
+                {
+                    "name": "\u6d77\u5357\u7701",
+                    "value": 930.0
+                },
+                {
+                    "name": "\u5b81\u590f\u56de\u65cf\u81ea\u6cbb\u533a",
+                    "value": 720.0
+                },
+                {
+                    "name": "\u9752\u6d77\u7701",
+                    "value": 410.0
+                },
+                {
+                    "name": "\u897f\u85cf\u81ea\u6cbb\u533a",
+                    "value": 210.0
+                }
+            ],
+            "roam": true,
+            "aspectScale": 0.75,
+            "nameProperty": "name",
+            "selectedMode": false,
+            "zoom": 1,
+            "zlevel": 0,
+            "z": 2,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "mapValueCalculation": "sum",
+            "showLegendSymbol": true,
+            "preserveAspect": false,
+            "clip": false,
+            "itemStyle": {
+                "borderColor": "#1e3a5f",
+                "borderWidth": 1
+            },
+            "emphasis": {
+                "itemStyle": {
+                    "borderColor": "#ffd700",
+                    "borderWidth": 2,
+                    "opacity": 0.95,
+                    "areaColor": "#f0c040"
+                }
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "\u7a0e\u6536\u6536\u5165\uff08\u4ebf\u5143\uff09"
+            ],
+            "selected": {},
+            "show": false,
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10,
+            "triggerEvent": false
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "displayTransition": true,
+        "formatter": function(params) {                        var val = params.value;                        if (val === undefined || val === null || isNaN(val)) {                            return params.name + '<br/>\u6682\u65e0\u6570\u636e';                        }                        var formatted = val.toLocaleString('zh-CN', {minimumFractionDigits: 1, maximumFractionDigits: 1});                        var bar = '';                        var pct = val / 21839.0;                        var blocks = Math.round(pct * 20);                        for (var i = 0; i < 20; i++) {                            bar += i < blocks ? '\u2588' : '\u2591';                        }                        return '<div style=\"font-family: Microsoft YaHei, sans-serif; padding: 4px;\">'                            + '<b style=\"font-size:14px;color:#ffd700;\">' + params.name + '</b><br/>'                            + '<span style=\"color:#7fb3d3;\">\u7a0e\u6536\u6536\u5165\uff1a</span>'                            + '<span style=\"color:#00e5ff;font-size:16px;font-weight:bold;\">'                            + formatted + '</span>'                            + '<span style=\"color:#aaa;\"> \u4ebf\u5143</span><br/>'                            + '<span style=\"color:#555;font-size:11px;\">' + bar + '</span><br/>'                            + '<span style=\"color:#7fb3d3;font-size:11px;\">\u5360\u5168\u56fd\u6bd4\u4f8b\uff1a'                            + (pct * 100).toFixed(1) + '%</span>'                            + '</div>';                    },
+        "textStyle": {
+            "color": "#c8d6e5",
+            "richInheritPlainLabel": true
+        },
+        "backgroundColor": "rgba(13,17,23,0.92)",
+        "borderColor": "#1e3a5f",
+        "borderWidth": 1,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "2025\u5e74 \u00b7 \u4e2d\u56fd\u5404\u7701\u7a0e\u6536\u6536\u5165\u70ed\u529b\u56fe",
+            "target": "blank",
+            "subtext": "\u6570\u636e\u6765\u6e90\uff1a\u805a\u6c47\u6570\u636e (gotohui.com/finance/topic-5508 \u00b7 topic-5548) / \u5404\u7701\u8d22\u653f\u5385\u516c\u544a | \u5355\u4f4d\uff1a\u4ebf\u5143\u4eba\u6c11\u5e01",
+            "subtarget": "blank",
+            "left": "center",
+            "top": "20px",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false,
+            "textStyle": {
+                "color": "#e8f4fd",
+                "fontWeight": "bold",
+                "fontFamily": "Microsoft YaHei, SimHei, sans-serif",
+                "fontSize": 26,
+                "richInheritPlainLabel": true
+            },
+            "subtextStyle": {
+                "color": "#7fb3d3",
+                "fontSize": 12,
+                "richInheritPlainLabel": true
+            }
+        }
+    ],
+    "visualMap": {
+        "show": true,
+        "type": "continuous",
+        "min": 210.0,
+        "max": 21839.0,
+        "text": [
+            "\u9ad8",
+            "\u4f4e"
+        ],
+        "textStyle": {
+            "color": "#c8d6e5",
+            "fontSize": 12,
+            "richInheritPlainLabel": true
+        },
+        "inRange": {
+            "color": [
+                "#0a2a4a",
+                "#0e4d7a",
+                "#1a6fa8",
+                "#2196d0",
+                "#00bcd4",
+                "#26d7c0",
+                "#80ff9e",
+                "#ffeb3b",
+                "#ff9800",
+                "#ff3d00"
+            ]
+        },
+        "calculable": true,
+        "inverse": false,
+        "splitNumber": 5,
+        "hoverLink": true,
+        "orient": "vertical",
+        "left": "30px",
+        "bottom": "60px",
+        "padding": 5,
+        "showLabel": true,
+        "itemWidth": 20,
+        "itemHeight": 140,
+        "borderWidth": 0
+    }
+};
+        chart_062a770421464e96889a843d24dae40c.setOption(option_062a770421464e96889a843d24dae40c);
+    </script>
+</body>
+</html>
